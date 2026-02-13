@@ -1,0 +1,618 @@
+Emp No,First Name,Gender,Start Date,Salary,Bonus %,Senior Management,Team
+1,Thomas,Male,3-31-1996,61933,4.17,TRUE,
+2,Maria,Female,4-23-1993,130590,11.858,FALSE,Finance
+3,Larry,Male,1-24-1998,101004,1.389,TRUE,Client Services
+4,Dennis,Male,4-18-1987,115163,10.125,FALSE,Legal
+5,Ruby,Female,8-17-1987,65476,10.012,TRUE,Product
+6,,Female,7-20-2015,45906,11.598,,Finance
+7,Angela,Female,11-22-2005,95570,18.523,TRUE,Engineering
+8,Julie,Female,10-26-1997,102508,12.637,TRUE,Legal
+9,Gary,Male,1-27-2008,109831,5.831,FALSE,Sales
+10,Kimberly,Female,1-14-1999,41426,14.543,TRUE,Finance
+11,Jeremy,Male,9-21-2010,90370,7.369,FALSE,Human Resources
+12,Diana,Female,10-23-1981,132940,19.082,FALSE,Client Services
+13,Donna,Female,7-22-2010,81014,1.894,FALSE,Product
+14,Lois,,4-22-1995,64714,4.934,TRUE,Legal
+15,,Male,6-14-2012,125792,5.042,,
+16,Craig,Male,2-27-2000,37598,7.757,TRUE,Marketing
+17,Terry,Male,11-27-1981,124008,13.464,TRUE,Client Services
+18,Benjamin,Male,1-26-2005,79529,7.008,TRUE,Legal
+19,Joyce,,2-20-2005,88657,12.752,FALSE,Product
+20,,Male,8-21-1998,122340,6.417,,
+21,Jean,Female,12-18-1993,119082,16.18,FALSE,Business Development
+22,Rachel,Female,2-16-2009,142032,12.599,FALSE,Business Development
+23,Linda,Female,10-19-1981,57427,9.557,TRUE,Client Services
+24,Stephanie,Female,9-13-1986,36844,5.574,TRUE,Business Development
+25,,Male,1-29-2016,122173,7.797,,Client Services
+26,Christine,,6-28-2015,66582,11.308,TRUE,Business Development
+27,Cynthia,Female,11-16-1988,145146,7.482,TRUE,Product
+28,Roger,Male,4-17-1980,88010,13.886,TRUE,Sales
+29,Bruce,Male,11-28-2009,114796,6.796,FALSE,Finance
+30,Kathy,Female,6-22-2005,66820,9,TRUE,Client Services
+31,Clarence,Male,3-26-1996,93581,6.083,TRUE,Business Development
+32,Chris,,1-24-1980,113590,3.055,FALSE,Sales
+33,Nancy,Female,9-23-2000,94976,13.83,TRUE,Engineering
+34,,,12-17-2011,41126,14.009,,Sales
+35,Todd,Male,2-18-1990,49339,1.695,TRUE,Human Resources
+36,Sara,Female,8-15-2007,83677,8.999,FALSE,Engineering
+37,Karen,Female,11-30-1999,102488,17.653,TRUE,Product
+38,Henry,Male,6-26-1996,64715,15.107,TRUE,Human Resources
+39,Paula,,11-23-2005,48866,4.271,FALSE,Distribution
+40,Nancy,Female,12-15-2012,125250,2.672,TRUE,Business Development
+41,Rachel,Female,8-16-1999,51178,9.735,TRUE,Finance
+42,Jose,Male,10-30-2004,84834,14.33,TRUE,Finance
+43,Irene,,7-14-2015,100863,4.382,TRUE,Finance
+44,Charles,Male,9-14-2004,107391,1.26,TRUE,Marketing
+45,Bonnie,Female,11-13-1988,115814,4.99,FALSE,Product
+46,Gerald,,3-17-1995,137126,15.602,TRUE,Sales
+47,Christopher,Male,3-30-2008,47369,14.822,FALSE,Legal
+48,Steven,Male,3-30-1980,35095,8.379,TRUE,Client Services
+49,Shawn,Male,9-23-2005,148115,6.539,TRUE,Finance
+50,Doris,Female,8-20-2004,83072,7.511,FALSE,Finance
+51,Annie,,9-29-2007,103495,17.29,TRUE,Business Development
+52,Annie,Female,1-30-1993,144887,8.276,TRUE,Sales
+53,Donna,Female,11-27-1991,64088,6.155,TRUE,Legal
+54,Janice,,8-21-1997,91719,11.583,TRUE,Legal
+55,James,,1-26-2005,128771,8.309,FALSE,
+56,Linda,Female,5-25-2000,119009,12.506,TRUE,Business Development
+57,Harry,Male,8-26-1981,130620,7.03,FALSE,Legal
+58,Cynthia,Female,3-21-1994,142321,1.737,FALSE,Finance
+59,Laura,,7-19-2014,140371,10.62,TRUE,Marketing
+60,Tina,Female,6-16-2016,100705,16.961,TRUE,Marketing
+61,Melissa,Female,6-21-2005,48109,14.995,FALSE,Finance
+62,Aaron,Male,2-17-2012,61602,11.849,TRUE,Marketing
+63,John,Male,12-23-1989,80740,19.305,FALSE,Marketing
+64,Steven,Male,4-23-2013,68680,16.565,FALSE,Legal
+65,Christopher,Male,4-22-2000,37919,11.449,FALSE,
+66,Shirley,Female,6-20-2001,147113,16.135,FALSE,Legal
+67,Bonnie,Female,12-17-1999,42153,8.454,TRUE,Business Development
+68,Willie,Male,11-27-2003,64363,4.023,FALSE,Marketing
+69,,Male,6-22-1991,76189,18.988,,Legal
+70,Peter,Male,11-17-1994,84885,15.402,FALSE,Business Development
+71,Christina,Female,4-13-2012,110169,13.892,TRUE,Engineering
+72,Helen,Female,11-29-2001,73789,14.841,TRUE,Product
+73,Marilyn,Female,11-16-1983,76078,2.401,TRUE,Product
+74,Michelle,Female,3-30-1984,57325,17.179,TRUE,Human Resources
+75,William,Male,9-29-2002,66521,5.83,FALSE,Human Resources
+76,Kenneth,Male,8-25-1987,127654,16.439,TRUE,Client Services
+77,Antonio,Male,10-25-1988,60866,13.101,TRUE,Business Development
+78,Lois,Female,12-25-1987,106317,2.235,TRUE,Client Services
+79,Gloria,Female,6-29-2007,134148,8.833,TRUE,Legal
+80,Henry,Male,4-24-1995,43542,19.687,FALSE,Legal
+81,Adam,Male,5-21-2011,95327,15.12,FALSE,Distribution
+82,Ashley,Female,5-25-2006,112238,6.03,TRUE,Engineering
+83,Shirley,Female,2-28-1981,113850,1.854,FALSE,Marketing
+84,Adam,Male,12-24-1990,110194,14.727,TRUE,Product
+85,Teresa,,1-28-2016,140013,8.689,TRUE,Engineering
+86,Patricia,Female,11-25-1992,95322,4.15,FALSE,Product
+87,Philip,Male,7-17-2008,89227,3.996,FALSE,Legal
+88,Patrick,,7-14-1991,124488,14.837,TRUE,Sales
+89,,Female,8-17-2014,86230,8.578,,Distribution
+90,Ruth,Female,8-19-1999,129297,8.067,TRUE,Client Services
+91,Rebecca,Female,11-15-1980,85730,5.359,TRUE,Product
+92,Marie,Female,3-16-2003,104058,17.695,TRUE,Business Development
+93,Howard,Male,4-27-1992,105062,1.563,FALSE,Human Resources
+94,,Female,7-27-2005,79536,14.443,,Product
+95,Norma,Female,2-28-1999,114412,8.756,TRUE,Marketing
+96,James,,11-22-1983,68501,14.316,FALSE,Marketing
+97,Kathy,Female,3-18-2000,149563,16.991,TRUE,Finance
+98,Marilyn,,8-22-1999,103386,11.451,FALSE,Distribution
+99,Arthur,Male,4-13-1998,89786,14.422,TRUE,Legal
+100,Mary,Female,8-13-1999,134645,18.197,FALSE,Business Development
+101,,Female,3-23-2014,59148,9.061,,Legal
+102,Christopher,Male,12-24-2011,142178,17.984,TRUE,Sales
+103,Irene,Female,1-29-1992,133772,19.02,TRUE,Sales
+104,Patrick,Male,8-17-2007,143499,17.495,TRUE,Engineering
+105,Sara,Female,9-23-1991,97058,9.402,FALSE,Finance
+106,Lillian,Female,12-21-2008,85446,3.959,TRUE,Engineering
+107,,,9-18-2007,40297,6.185,,Client Services
+108,Willie,Male,2-17-1998,146651,1.451,TRUE,Engineering
+109,Jessica,Female,10-23-1995,68759,19.343,TRUE,Finance
+110,Randy,Male,11-14-1999,58129,1.952,TRUE,Distribution
+111,Lillian,Female,6-19-1999,123940,12.184,TRUE,Business Development
+112,Ruth,,5-18-1999,98233,2.518,TRUE,Distribution
+113,Jerry,Male,12-18-2003,140810,9.177,TRUE,Client Services
+114,Sandra,Female,1-19-1983,42090,8.842,TRUE,Legal
+115,,Female,2-23-2005,149654,1.825,,Sales
+116,Roger,Male,11-19-2004,51430,6.46,FALSE,Marketing
+117,Charles,Male,10-14-2000,71749,15.931,FALSE,Legal
+118,Carol,Female,3-19-1996,57783,9.129,FALSE,Finance
+119,Lois,Female,10-18-2013,36946,6.652,FALSE,Engineering
+120,Rebecca,Female,2-18-1995,109259,4.443,TRUE,Legal
+121,Irene,Female,1-30-2004,131038,8.996,FALSE,Distribution
+122,Ronald,Male,4-30-2014,121068,12.757,TRUE,Product
+123,Maria,Female,12-27-1990,36067,9.64,TRUE,Product
+124,Jonathan,Male,7-17-2009,130581,16.736,TRUE,
+125,Kimberly,Female,7-15-1997,36643,7.953,FALSE,Marketing
+126,Brandon,Male,3-27-2006,115711,8.012,TRUE,Finance
+127,Katherine,Female,11-14-1999,57531,1.767,FALSE,Client Services
+128,Emily,Female,9-20-2007,89434,11.295,FALSE,Engineering
+129,Linda,Female,6-24-2006,110967,19.612,TRUE,Human Resources
+130,Evelyn,Female,5-24-1980,81673,15.364,TRUE,Engineering
+131,Julie,Female,7-23-1989,109588,3.55,FALSE,Engineering
+132,Mary,Female,5-30-2009,92544,3.8,FALSE,Client Services
+133,Matthew,Male,7-31-2013,142373,2.462,FALSE,Marketing
+134,Gregory,,6-15-1992,98865,10.628,TRUE,Finance
+135,Billy,Male,3-13-1995,120444,7.768,TRUE,Finance
+136,,Female,6-17-1991,71945,5.56,,Marketing
+137,Gregory,Male,1-29-2000,109564,3.845,FALSE,Legal
+138,Jason,Male,10-17-1999,78417,3.067,FALSE,Finance
+139,Daniel,Male,4-30-2010,106947,15.866,TRUE,Legal
+140,Sarah,Female,9-14-1995,87298,2.311,FALSE,Distribution
+141,Kathy,Female,4-19-1995,50905,9.404,TRUE,Finance
+142,Todd,Male,4-13-1999,59728,11.226,TRUE,Client Services
+143,Bobby,Male,9-23-1994,51685,17.445,TRUE,Engineering
+144,George,,2-24-1988,38375,8.999,FALSE,Legal
+145,Diane,Female,4-18-1993,64084,17.018,FALSE,Product
+146,Cheryl,Female,9-23-2008,52080,9.375,FALSE,Legal
+147,Kevin,Male,3-25-1982,35061,5.128,FALSE,Legal
+148,Phyllis,,4-21-1984,94088,19.107,FALSE,Distribution
+149,Robert,Male,10-27-1990,38041,18.428,TRUE,Engineering
+150,Brenda,,7-27-2010,106115,3.742,TRUE,Product
+151,,,4-28-2003,113732,10.391,,Sales
+152,Edward,Male,5-27-1985,110485,7.995,FALSE,Client Services
+153,Denise,Female,3-20-2009,115118,5.108,FALSE,Human Resources
+154,Debra,Female,3-13-1998,48696,4.75,FALSE,Legal
+155,,Male,11-25-1999,42676,15.517,,Sales
+156,Michael,Male,1-24-2002,43586,12.659,FALSE,
+157,Gloria,Female,3-27-2007,90730,2.491,FALSE,Distribution
+158,Anne,Female,7-16-1986,69134,3.723,TRUE,Engineering
+159,Sarah,,11-21-1985,58295,14.603,TRUE,Engineering
+160,Stephanie,Female,3-24-1983,50141,13.218,TRUE,Human Resources
+161,Roy,Male,9-23-2004,101941,3.45,FALSE,Client Services
+162,Frank,,11-20-2001,58563,12.062,TRUE,Marketing
+163,Fred,Male,2-20-1980,74129,18.225,FALSE,Product
+164,Debra,Female,2-22-1994,104250,18.456,TRUE,Business Development
+165,Brenda,,5-29-1991,82439,19.062,FALSE,Sales
+166,Betty,Female,6-28-2005,51613,12.984,FALSE,Distribution
+167,Judy,Female,9-16-1997,65931,2.304,FALSE,Human Resources
+168,Walter,,12-21-1999,66757,18.099,FALSE,Distribution
+169,Jessica,Female,9-27-1985,75145,6.388,TRUE,Legal
+170,Jeremy,Male,6-14-1988,129460,13.657,TRUE,
+171,Jesse,Male,10-25-1999,118733,9.653,FALSE,Marketing
+172,Virginia,Female,10-20-1999,46905,19.154,FALSE,Distribution
+173,Daniel,Male,9-15-2007,123811,7.664,TRUE,Human Resources
+174,Patrick,,8-30-2004,137314,4.542,TRUE,Marketing
+175,Emily,Female,1-13-1988,36711,19.028,TRUE,Human Resources
+176,Alan,Male,6-26-1988,111786,3.592,TRUE,Engineering
+177,Joan,,7-25-1980,38712,3.657,FALSE,Client Services
+178,Marilyn,Female,9-26-1981,86386,2.937,FALSE,Distribution
+179,Harold,Male,2-20-1990,66775,2.158,TRUE,Legal
+180,Ernest,,1-18-2002,72145,13.448,TRUE,Finance
+181,Gerald,Male,4-16-2001,121604,1.923,TRUE,Sales
+182,Bobby,Male,3-31-1996,112117,6.338,FALSE,
+183,Kathy,Female,12-18-2013,132381,8.34,FALSE,Business Development
+184,Jacqueline,Female,11-25-1981,145988,18.243,FALSE,Marketing
+185,Julie,Female,3-23-1986,56926,7.507,FALSE,Sales
+186,Linda,Female,12-16-1990,115658,3.041,TRUE,Sales
+187,Jeffrey,Male,6-18-1997,45150,12.075,TRUE,Product
+188,Aaron,Male,1-29-1994,58755,5.097,TRUE,Marketing
+189,Samuel,Male,12-19-1991,76076,5.319,TRUE,Finance
+190,,Male,1-27-2010,87760,14.987,,Engineering
+191,Randy,Male,3-16-2014,135119,7.887,FALSE,Client Services
+192,Fred,Male,2-13-1987,121723,18.645,TRUE,Product
+193,Todd,Male,5-23-2011,85074,1.844,FALSE,Client Services
+194,Robert,Male,11-18-2014,85799,19.93,FALSE,Finance
+195,Mark,Male,1-22-2007,75150,12.182,TRUE,Legal
+196,Richard,Male,9-27-2005,86326,10.717,FALSE,Product
+197,Michael,Male,11-22-1991,98753,16.443,TRUE,Human Resources
+198,Carlos,Male,9-19-2007,77327,11.58,TRUE,Finance
+199,Marie,Female,10-20-2011,62666,10.247,FALSE,Product
+200,Ronald,Male,2-24-2009,96633,4.99,TRUE,Engineering
+201,Steven,Male,11-21-2006,83706,6.96,TRUE,Human Resources
+202,James,Male,11-22-1998,74086,5.778,TRUE,Human Resources
+203,Lori,Female,3-31-1988,95389,14.223,FALSE,Sales
+204,Phyllis,Female,11-24-2005,140347,8.723,FALSE,Sales
+205,Thomas,,8-31-1995,41549,3.95,FALSE,Sales
+206,,Male,4-22-1997,65078,3.095,,Marketing
+207,Andrea,Female,9-14-2003,115913,12.121,FALSE,Legal
+208,Russell,Male,8-13-2014,121160,7.843,FALSE,Engineering
+209,Scott,Male,12-17-2011,90429,4.45,FALSE,Product
+210,Sarah,Female,5-22-1994,64207,7.824,TRUE,Client Services
+211,Susan,Female,9-25-2004,80688,18.892,TRUE,Sales
+212,Justin,,4-15-2005,96978,13.865,FALSE,Finance
+213,Juan,Male,4-16-2002,97364,3.595,FALSE,Product
+214,Gloria,,7-19-1983,140885,1.113,FALSE,Human Resources
+215,Jennifer,,1-24-1989,58520,16.231,TRUE,Client Services
+216,Marilyn,Female,12-17-1982,147183,8.748,FALSE,Business Development
+217,Mary,Female,10-18-2009,87721,12.484,FALSE,Product
+218,Linda,Female,7-15-2009,144001,2.194,FALSE,Business Development
+219,Larry,Male,8-27-2003,91133,5.14,FALSE,Sales
+220,Kenneth,Male,4-13-1999,81839,12.072,FALSE,Sales
+221,,Female,12-31-2006,81444,3.171,,Distribution
+222,Brandon,Male,10-16-2015,112548,4.664,FALSE,Engineering
+223,Russell,Male,10-30-1994,114334,9.669,FALSE,Product
+224,,Female,9-18-2002,118906,4.537,,Marketing
+225,Pamela,,7-15-2001,72979,5.66,FALSE,Sales
+226,,Female,4-18-1996,107024,12.182,,
+227,Carlos,Male,7-28-2010,50167,2.362,FALSE,Product
+228,Jack,Male,12-24-1980,106995,15.723,FALSE,Product
+229,Debra,Female,1-19-2010,70492,8.895,FALSE,Client Services
+230,Phyllis,Female,1-15-1995,125881,16.697,FALSE,Sales
+231,Robert,Male,10-29-1994,123294,19.894,FALSE,Client Services
+232,Gloria,Female,9-19-1989,131045,11.312,TRUE,Product
+233,Sharon,,10-28-1984,97635,10.413,TRUE,Client Services
+234,Barbara,,4-26-2001,94493,13.443,TRUE,Sales
+235,Marilyn,Female,8-15-1989,140502,9.989,TRUE,Sales
+236,Ralph,Male,10-27-2010,106310,4.03,TRUE,Client Services
+237,Kathy,Female,11-25-2001,93753,7.094,TRUE,Sales
+238,Clarence,Male,1-13-2005,116693,13.835,TRUE,Distribution
+239,Doris,Female,7-29-1992,85215,7.425,TRUE,Human Resources
+240,Billy,,3-16-2004,62913,18.241,TRUE,Marketing
+241,Norma,Female,4-16-1996,38872,9.302,TRUE,Business Development
+242,Richard,,11-28-1992,124655,14.272,TRUE,Engineering
+243,Sarah,,7-20-1990,109980,8.86,FALSE,Sales
+244,Mary,Female,8-22-2010,42214,17.538,TRUE,Business Development
+245,Steve,,2-23-2002,83159,9.55,TRUE,Distribution
+246,Jeremy,Male,5-29-1994,47885,19.276,TRUE,Human Resources
+247,Ernest,Male,8-14-2012,126232,6.191,TRUE,Sales
+248,Kevin,Male,6-23-1981,134598,11.699,FALSE,Business Development
+249,Johnny,Male,9-14-1992,115194,5.861,TRUE,Marketing
+250,Gary,Male,8-18-2011,49101,11.9,TRUE,Business Development
+251,Shirley,,11-16-1990,67811,12.699,FALSE,Finance
+252,,Male,6-29-2008,111043,5.966,,Distribution
+253,Sarah,,8-31-1981,37748,9.047,FALSE,Human Resources
+254,Justin,Male,5-22-1986,121508,19.334,TRUE,Finance
+255,Kevin,Male,11-20-1986,79906,18.021,TRUE,Sales
+256,Victor,Male,9-24-2005,123144,16.261,TRUE,Product
+257,Deborah,Female,11-25-1980,46953,17.436,FALSE,Client Services
+258,Todd,Male,3-16-2016,134408,3.56,TRUE,Human Resources
+259,Christopher,Male,5-13-1999,68028,7.869,TRUE,Finance
+260,Rose,Female,5-28-2015,149903,5.63,FALSE,Human Resources
+261,Charles,Male,12-16-1999,104014,7.077,FALSE,Legal
+262,Wanda,Female,7-20-2008,65362,7.132,TRUE,Legal
+263,Kathryn,Female,8-29-2007,53061,11.864,TRUE,Finance
+264,Denise,Female,3-18-2001,36697,11.196,TRUE,Sales
+265,Jason,Male,11-20-1998,69244,6.22,TRUE,
+266,Aaron,Male,7-22-1990,52119,11.343,TRUE,Client Services
+267,Louise,Female,5-13-2003,46666,1.886,TRUE,Business Development
+268,Julie,Female,4-23-1998,73437,2.518,TRUE,Finance
+269,,Male,5-24-2016,76409,7.008,,Distribution
+270,Cheryl,Female,8-16-1994,67150,15.85,TRUE,Marketing
+271,Gregory,Male,5-15-2009,142208,11.204,TRUE,Engineering
+272,Wayne,Male,1-30-1992,81183,17.066,FALSE,Client Services
+273,Beverly,Female,11-30-2005,107163,3.665,TRUE,Human Resources
+274,Willie,Male,8-22-2009,55038,19.691,FALSE,Legal
+275,Terry,,7-15-2016,140002,19.49,TRUE,Marketing
+276,Scott,Male,11-17-2012,146812,1.965,TRUE,Marketing
+277,Annie,Female,12-19-1994,40119,4.338,TRUE,Human Resources
+278,,Male,2-21-1995,136602,10.429,,Marketing
+279,Ruth,Female,10-24-2000,69579,18.029,TRUE,Human Resources
+280,Albert,Male,9-30-2007,102626,15.843,FALSE,Finance
+281,Tina,Female,1-17-2005,88276,14.248,FALSE,Legal
+282,Craig,Male,4-14-1996,125556,7.996,FALSE,Engineering
+283,Lawrence,Male,5-13-2005,74640,18.641,FALSE,Marketing
+284,Helen,Female,10-31-1997,52875,4.188,FALSE,Legal
+285,Amy,Female,6-19-2002,122897,8.222,TRUE,Engineering
+286,Janice,Female,6-28-1997,136032,10.696,TRUE,Marketing
+287,Ryan,Male,7-20-1993,139917,11.466,FALSE,Distribution
+288,Clarence,Male,8-20-1992,124365,8.457,FALSE,Business Development
+289,Jonathan,Male,8-15-2002,104749,11.364,FALSE,Engineering
+290,Stephanie,Female,11-26-1992,122121,7.937,TRUE,Engineering
+291,Kathy,Female,10-25-1996,143541,8.461,FALSE,Human Resources
+292,Albert,Male,8-14-2008,137840,9.705,FALSE,Business Development
+293,Michael,Male,5-22-2011,73354,18.357,FALSE,Business Development
+294,Amy,Female,3-30-2008,106249,15.967,FALSE,Sales
+295,,Female,4-27-2013,93847,1.085,,Business Development
+296,,Female,4-26-1992,115436,3.099,,Human Resources
+297,Joe,Male,4-14-2000,50645,11.119,FALSE,Marketing
+298,Ashley,Female,8-15-1997,142415,1.985,TRUE,Finance
+299,Judith,Female,11-23-2007,117055,7.461,FALSE,Marketing
+300,Jerry,Male,1-30-1995,121357,18.845,FALSE,Business Development
+301,Barbara,Female,3-21-2002,47322,7.25,TRUE,Sales
+302,Eugene,Male,5-24-1984,81077,2.117,FALSE,Sales
+303,Johnny,Male,2-26-2016,76394,5.437,TRUE,Marketing
+304,Diana,Female,6-13-1994,41831,4.548,FALSE,Business Development
+305,,Female,6-24-2014,38275,10.494,,Distribution
+306,,Male,4-20-1980,71520,13.248,,Engineering
+307,Donald,Male,7-14-1995,106472,6.499,TRUE,Client Services
+308,Scott,Male,11-23-1996,96111,15.592,FALSE,Human Resources
+309,Frank,Male,4-27-2003,140303,17.07,FALSE,Legal
+310,Jimmy,Male,11-19-2013,63549,19.624,FALSE,
+311,Amy,,12-25-1984,63888,18.115,TRUE,Product
+312,Diana,Female,1-19-1995,86883,18.003,TRUE,Product
+313,Raymond,Male,2-16-2009,37812,3.178,FALSE,Human Resources
+314,Peter,Male,2-22-2003,56580,8.411,TRUE,
+315,,,9-25-1981,83895,17.971,,Engineering
+316,Catherine,Female,8-31-2013,58047,14.858,TRUE,Distribution
+317,Peter,,10-13-2014,118840,14.509,TRUE,Client Services
+318,Steve,Male,8-22-1995,67780,9.54,TRUE,Human Resources
+319,Barbara,Female,3-22-2004,144677,8.696,FALSE,Finance
+320,Jimmy,,8-26-1983,86676,7.175,TRUE,Product
+321,Christopher,Male,4-23-2014,82401,7.252,FALSE,Client Services
+322,Kathleen,Female,6-13-2014,35575,14.595,FALSE,Distribution
+323,Lisa,Female,2-26-2005,38078,10.28,TRUE,Product
+324,Louise,Female,9-18-1981,91462,8.205,FALSE,Marketing
+325,Clarence,Male,8-26-1982,146589,4.905,TRUE,Business Development
+326,Cynthia,Female,9-14-1991,51633,13.472,TRUE,Business Development
+327,Anna,Female,4-15-2008,117293,2.366,FALSE,Client Services
+328,Evelyn,Female,9-22-1998,51525,10.366,FALSE,Finance
+329,Sara,Female,2-25-1980,75484,3.186,FALSE,Finance
+330,Gregory,Male,6-18-1984,82726,16.304,TRUE,Marketing
+331,Philip,Male,7-18-1985,122319,19.122,FALSE,Engineering
+332,Phyllis,,10-25-1985,99150,6.007,FALSE,Client Services
+333,Anne,Female,10-26-1996,71930,18.451,TRUE,Product
+334,Arthur,Male,12-16-2014,66819,6.639,TRUE,Marketing
+335,Linda,Female,8-18-1985,51431,13.295,FALSE,Engineering
+336,Ashley,Female,11-17-1999,120675,6.51,FALSE,Human Resources
+337,Kathleen,Female,9-20-1996,71430,8.572,FALSE,Engineering
+338,Andrew,Male,3-29-1985,43414,7.563,TRUE,Client Services
+339,Susan,Female,4-18-1986,90829,19.142,FALSE,Marketing
+340,Kelly,Female,8-16-1996,41427,1.431,FALSE,Product
+341,Raymond,Male,1-13-1996,114244,16.69,FALSE,Human Resources
+342,Kimberly,Female,12-30-1981,81800,5.435,TRUE,
+343,,Female,1-13-2009,118736,7.421,,Client Services
+344,John,Male,1-22-1995,66077,5.809,TRUE,Product
+345,Michael,Male,7-30-1993,35013,14.879,FALSE,Product
+346,Amanda,Female,3-17-1982,107111,1.438,TRUE,Product
+347,Harold,Male,10-18-2010,65673,1.187,TRUE,Legal
+348,Harry,Male,1-27-1985,65482,18.089,FALSE,
+349,Ernest,Male,1-28-1990,81919,15.118,FALSE,Marketing
+350,Harry,Male,11-19-1982,59277,10.2,FALSE,Finance
+351,Jack,Male,5-30-2012,70367,18.266,TRUE,Legal
+352,Shirley,Female,4-16-1988,132156,2.754,FALSE,Marketing
+353,Rose,Female,10-30-2004,56961,7.585,FALSE,Marketing
+354,Cheryl,Female,7-23-1982,98841,8.945,TRUE,Client Services
+355,Cynthia,Female,5-23-1980,78226,2.419,FALSE,Human Resources
+356,Sandra,Female,4-24-1995,116931,9.657,TRUE,Human Resources
+357,Andrea,Female,10-30-1994,87575,13.346,TRUE,Business Development
+358,Rachel,Female,4-22-1988,110924,7.808,FALSE,Distribution
+359,Justin,Male,5-24-1981,78351,15.221,FALSE,Sales
+360,Marie,Female,11-23-2000,125574,4.644,FALSE,Sales
+361,Louis,Male,4-15-2011,95198,2.075,FALSE,Business Development
+362,Teresa,Female,6-24-1987,69740,8.294,FALSE,Distribution
+363,Frances,Female,7-21-2001,91996,11.506,FALSE,Product
+364,Barbara,,12-20-1994,90556,15.749,TRUE,Distribution
+365,Christine,,6-15-1980,50366,9.862,TRUE,Marketing
+366,Bobby,,7-21-2003,84232,15.704,TRUE,Engineering
+367,Carl,,10-26-1991,100888,12.49,TRUE,Business Development
+368,Bruce,Male,3-15-2013,141335,15.427,TRUE,Engineering
+369,Rose,Female,5-20-1982,97691,2.142,FALSE,Client Services
+370,Mildred,Female,2-21-1981,47266,10.256,FALSE,Client Services
+371,,Male,10-13-1983,139754,12.74,,Sales
+372,,Female,10-24-1993,116236,17.274,,Engineering
+373,Todd,Male,2-16-2010,103405,15.91,FALSE,Sales
+374,Alan,Male,2-17-2012,41453,10.084,FALSE,Product
+375,Elizabeth,,2-16-1981,52730,12.525,FALSE,Marketing
+376,Julie,,10-21-2000,60361,7.099,TRUE,Distribution
+377,Edward,Male,8-30-2001,73105,6.083,TRUE,Engineering
+378,Kathy,Female,1-14-2001,45682,1.451,TRUE,Marketing
+379,Peter,Male,11-24-1992,69297,1.268,FALSE,Finance
+380,Beverly,Female,10-22-1990,59070,19.064,TRUE,Engineering
+381,Irene,Female,6-23-2005,89780,8.999,TRUE,Sales
+382,Irene,Female,11-29-2006,125018,9.601,TRUE,Legal
+383,Jeremy,Male,11-26-1997,133033,12.2,FALSE,Sales
+384,Cynthia,Female,6-29-2015,82408,8.701,TRUE,Marketing
+385,,Female,4-13-1997,131755,2.93,,
+386,Anne,Female,11-21-1984,128305,16.636,FALSE,Marketing
+387,Michael,Male,7-13-1988,47079,2.617,FALSE,Legal
+388,Rebecca,Female,2-23-1990,134673,6.878,FALSE,Engineering
+389,Andrea,Female,11-17-2011,123591,6.5,TRUE,Engineering
+390,Carl,Male,3-30-1987,75598,19.289,FALSE,
+391,Randy,Male,9-27-2000,89831,13.047,TRUE,
+392,Kathleen,Female,8-28-2004,42553,3.756,TRUE,Distribution
+393,Amanda,Female,1-25-1995,102081,5.203,FALSE,Sales
+394,Amanda,,3-16-2010,135118,15.108,FALSE,Finance
+395,Shawn,Male,9-29-1987,71975,9.77,FALSE,Human Resources
+396,Katherine,Female,8-13-1996,149908,18.912,FALSE,Finance
+397,Anna,,3-13-1985,45418,10.162,FALSE,Marketing
+398,Elizabeth,Female,2-21-2010,79145,19.78,FALSE,Finance
+399,Gregory,Male,11-15-1999,128031,15.857,TRUE,Business Development
+400,Ruth,Female,2-17-2004,59969,14.064,TRUE,Finance
+401,Deborah,Female,11-21-1985,113129,17.371,FALSE,Client Services
+402,Debra,Female,5-28-2006,42296,16.922,FALSE,Product
+403,Carl,Male,12-14-1984,63395,11.411,FALSE,Legal
+404,Walter,Male,9-24-2007,125382,13.613,TRUE,Client Services
+405,Jessica,Female,10-19-1986,90285,13.591,TRUE,Client Services
+406,Steve,,8-27-2009,53692,4.785,TRUE,Marketing
+407,Mary,,12-24-1986,100341,6.662,FALSE,Distribution
+408,Craig,Male,8-21-1995,123876,4.225,FALSE,Engineering
+409,Katherine,Female,12-19-2000,41643,4.659,TRUE,Distribution
+410,Andrea,Female,8-31-1989,113760,12.866,TRUE,Distribution
+411,Anthony,Male,2-13-2013,146141,3.645,TRUE,Distribution
+412,Joseph,,3-28-1982,86564,11.879,TRUE,
+413,Martha,Female,9-14-2001,135758,14.782,TRUE,Client Services
+414,Ralph,Male,3-24-1996,50455,16.248,FALSE,Business Development
+415,,Male,8-28-2012,88733,1.932,,Human Resources
+416,Diane,Female,10-30-2009,130577,12.791,FALSE,Marketing
+417,Jacqueline,Female,9-20-1994,62371,15.77,TRUE,Client Services
+418,Brenda,Female,4-17-1984,87715,2.675,FALSE,Product
+419,Albert,Male,6-17-1992,86818,14.301,TRUE,Engineering
+420,Frank,Male,11-23-2002,75147,17.398,FALSE,Product
+421,Deborah,Female,4-23-2000,105573,5.268,TRUE,Product
+422,Robin,,12-20-2005,41230,6.611,TRUE,Distribution
+423,Alice,Female,1-21-2016,117787,10.485,FALSE,
+424,,Male,10-20-1989,88086,19.387,,Finance
+425,Paul,,2-18-2011,91462,18.704,FALSE,Finance
+426,,Male,12-27-1996,139959,8.992,,Distribution
+427,Bruce,Male,1-28-2007,134988,13.926,TRUE,Sales
+428,Harold,Male,5-15-2007,118753,8.162,FALSE,Sales
+429,Alice,Female,10-16-1995,92799,2.782,FALSE,Sales
+430,Samuel,Male,5-25-2012,85550,11.593,TRUE,Marketing
+431,,Male,5-23-1990,136655,9.801,,Distribution
+432,Amy,,5-19-1984,102839,10.385,TRUE,Distribution
+433,Robin,,9-16-2005,93201,11.712,TRUE,Legal
+434,Debra,Female,3-17-2011,84693,6.976,TRUE,Finance
+435,Brandon,,5-31-2004,73587,9.769,TRUE,Human Resources
+436,Harry,Male,9-23-2015,129148,15.193,TRUE,Engineering
+437,Edward,Male,11-27-1997,58327,17.095,TRUE,Finance
+438,Ann,Female,9-28-1994,79796,9.851,FALSE,Distribution
+439,Jonathan,Male,7-30-1984,83809,12.922,FALSE,Distribution
+440,Peter,Male,3-22-1982,77933,13.132,TRUE,Engineering
+441,Eric,Male,6-15-1993,51070,13.806,TRUE,Business Development
+442,Jason,,4-15-1988,97480,11.518,FALSE,Human Resources
+443,Terry,Male,10-21-2010,58357,7.969,FALSE,Engineering
+444,John,Male,1-29-1999,67165,13.001,FALSE,Engineering
+445,Harold,Male,4-16-2010,147417,11.626,TRUE,Business Development
+446,Joshua,Male,6-27-1997,95003,5.197,TRUE,Marketing
+447,Jeremy,Male,5-19-1991,131513,1.876,TRUE,Finance
+448,Daniel,Male,2-29-2016,77287,13,TRUE,
+449,Nicole,Female,4-26-2009,66047,18.674,TRUE,Marketing
+450,Ann,Female,7-16-2001,118431,12.772,TRUE,Finance
+451,,Male,6-17-2009,136681,3.655,,Business Development
+452,,Female,12-18-1994,138807,1.4,,Human Resources
+453,Barbara,Female,11-26-2002,82884,6.837,TRUE,Business Development
+454,Lawrence,Male,7-23-2011,122971,14.618,FALSE,Product
+455,Carlos,Male,1-25-1981,138598,14.737,FALSE,Sales
+456,Martin,Male,2-25-2016,61117,2.844,FALSE,Client Services
+457,Steven,Male,5-30-1980,100949,13.813,TRUE,Human Resources
+458,Judy,,7-15-2011,46829,5.19,TRUE,Finance
+459,James,Male,2-16-2008,69111,14.625,TRUE,Business Development
+460,Gloria,Female,8-19-2004,46602,1.027,TRUE,Business Development
+461,Ernest,Male,6-30-2001,61181,16.559,FALSE,Business Development
+462,Martha,Female,7-17-1997,94963,19.626,TRUE,Business Development
+463,Janet,,1-25-1986,85789,9.712,FALSE,Legal
+464,Henry,Male,2-23-2007,49665,18.338,FALSE,Business Development
+465,Denise,Female,2-19-1984,86150,3.997,FALSE,Client Services
+466,Stephen,Male,10-21-1984,121816,10.615,TRUE,Distribution
+467,Carl,,8-18-2007,98295,7.617,TRUE,Legal
+468,Shawn,Male,12-29-2006,57871,4.02,TRUE,Human Resources
+469,Jennifer,Female,3-31-2015,132084,10.006,TRUE,Engineering
+470,Jacqueline,Female,7-27-2008,125298,3.019,TRUE,Legal
+471,Alice,,4-23-1995,148339,11.479,TRUE,Finance
+472,Justin,Male,7-25-1991,112975,9.699,FALSE,Human Resources
+473,Robin,Female,3-26-2004,70248,9.66,TRUE,Sales
+474,Katherine,Female,9-22-2006,72002,13.178,TRUE,Product
+475,Peter,Male,5-22-1991,102577,12.026,TRUE,Product
+476,Lillian,Female,8-14-2009,113554,18.018,TRUE,Business Development
+477,,Male,10-24-1986,47176,10.736,,Finance
+478,,Female,6-18-2000,106428,10.867,,
+479,Bobby,Male,9-30-2004,79047,18.784,FALSE,Human Resources
+480,Kimberly,Female,4-20-1986,52970,4.513,FALSE,Sales
+481,Antonio,Male,12-28-2003,137979,5.266,FALSE,Distribution
+482,,,4-15-1991,132505,13.592,,Product
+483,Stephanie,Female,9-14-1982,96649,3.453,FALSE,Sales
+484,,Female,7-24-1982,57811,8.941,,Marketing
+485,Michelle,,3-31-2012,124441,16.353,FALSE,Business Development
+486,Anne,,4-18-1996,122762,9.564,FALSE,Distribution
+487,Andrea,Female,7-22-1999,149105,13.707,TRUE,Distribution
+488,Catherine,Female,8-31-1986,59970,12.801,FALSE,Client Services
+489,Rose,Female,12-31-1982,145001,19.85,FALSE,Engineering
+490,Ryan,Male,4-15-1988,91109,17.499,TRUE,Human Resources
+491,Lois,Female,7-28-2012,53954,19.075,FALSE,Product
+492,Shawn,Male,3-17-2008,39335,10.664,FALSE,Distribution
+493,Kathryn,Female,1-29-2008,86676,6.081,FALSE,Sales
+494,George,Male,9-27-1995,36749,19.754,FALSE,Finance
+495,,Male,12-13-1994,141311,5.478,,Product
+496,Rachel,Female,6-23-2011,54941,3.221,TRUE,Distribution
+497,Maria,,1-18-1986,106562,4,FALSE,Human Resources
+498,Kelly,Female,3-17-2007,39371,4.068,FALSE,Engineering
+499,Ruby,Female,5-31-2008,83112,4.083,FALSE,Marketing
+500,Kenneth,Male,12-14-1985,47232,17.862,TRUE,Legal
+501,William,Male,11-18-1993,54058,5.182,TRUE,Human Resources
+502,,Female,12-27-1980,80399,12.254,,Distribution
+503,Deborah,Female,2-26-2009,118043,7.266,TRUE,Business Development
+504,Julia,Female,8-18-2014,97566,2.147,FALSE,Marketing
+505,Jesse,,7-16-2014,98811,7.487,FALSE,Legal
+506,Johnny,Male,1-14-2007,71383,2.097,TRUE,Human Resources
+507,Michael,Male,8-31-2002,81206,19.908,TRUE,Distribution
+508,Kenneth,Male,1-15-2015,69112,7.588,TRUE,Finance
+509,Gerald,Male,5-28-2010,96511,9.331,FALSE,Human Resources
+510,Carolyn,Female,3-17-2004,118037,13.492,FALSE,Finance
+511,Joseph,Male,5-23-1985,139570,15.804,TRUE,Finance
+512,Joyce,Female,7-25-2001,51065,16.807,FALSE,Human Resources
+513,Lillian,Female,8-26-2002,103854,4.924,TRUE,Distribution
+514,Ruby,Female,8-13-2006,48354,19.501,FALSE,Business Development
+515,Louise,Female,2-26-1982,106362,8.965,FALSE,Sales
+516,Maria,,6-19-1985,148857,8.738,FALSE,Legal
+517,Bobby,Male,8-19-1996,147842,16.158,TRUE,
+518,Diana,Female,11-19-2004,105066,17.343,TRUE,Business Development
+519,Phillip,,10-20-2003,89700,2.277,TRUE,
+520,Bonnie,,1-18-2006,108946,12.211,FALSE,Finance
+521,Sean,Male,4-25-2006,108581,9.634,FALSE,Human Resources
+522,Jerry,Male,3-26-1989,140850,18.855,FALSE,Finance
+523,Ronald,Male,5-25-1983,50426,18.536,TRUE,Sales
+524,Phillip,Male,5-15-1984,134120,6.842,FALSE,Human Resources
+525,Ryan,Male,11-16-2012,57292,6.01,FALSE,
+526,Karen,Female,8-29-1997,80633,16.306,FALSE,Legal
+527,Bonnie,Female,8-25-2004,131943,14.249,FALSE,Client Services
+528,Earl,Male,6-15-2013,48046,7.737,FALSE,Marketing
+529,Katherine,Female,8-18-2013,97443,13.657,FALSE,Product
+530,Cynthia,,11-19-1996,107816,18.751,FALSE,Marketing
+531,Gerald,Male,3-29-2003,96329,2.469,TRUE,Engineering
+532,Brenda,Female,1-18-2015,73749,19.332,FALSE,Business Development
+533,Jacqueline,Female,5-25-2003,125418,8.064,FALSE,Distribution
+534,Amy,Female,5-20-2009,75415,19.132,FALSE,Client Services
+535,Robert,,5-25-2007,90998,8.382,FALSE,Finance
+536,Ruby,Female,1-28-1980,142868,6.318,FALSE,Marketing
+537,Sara,,11-18-2014,135990,14.344,TRUE,Distribution
+538,Kathryn,Female,10-27-1995,57300,18.015,FALSE,Marketing
+539,Lisa,Female,10-17-2003,73706,18.53,FALSE,Finance
+540,Anthony,Male,1-30-2014,96795,14.837,FALSE,Sales
+541,,Male,11-24-2015,145329,7.1,,Finance
+542,Timothy,Male,8-25-1991,92587,8.475,FALSE,Finance
+543,Brandon,Male,10-23-1995,60263,2.709,FALSE,Sales
+544,Frank,Male,7-27-2013,91406,5.681,TRUE,Business Development
+545,Betty,Female,11-19-2002,37005,7.645,TRUE,Marketing
+546,Janice,,11-19-1991,139791,16.968,FALSE,Business Development
+547,Kenneth,,2-28-1994,95296,10.146,FALSE,Finance
+548,Jane,Female,4-27-2012,59680,15.211,TRUE,Business Development
+549,Walter,Male,5-21-1992,144701,16.323,TRUE,Marketing
+550,Christina,Female,6-23-2002,35477,18.178,FALSE,Human Resources
+551,,Male,5-23-2001,103877,6.322,,Distribution
+552,Heather,Female,7-29-1983,47605,14.955,TRUE,Human Resources
+553,Stephanie,Female,6-26-1988,136604,6.16,TRUE,Human Resources
+554,Frances,Female,5-16-2014,35884,17.667,FALSE,Sales
+555,Elizabeth,Female,7-27-1998,137144,10.081,FALSE,Finance
+556,Janice,Female,12-17-2009,102697,3.283,FALSE,Engineering
+557,Melissa,Female,10-22-2002,45223,8.879,TRUE,Legal
+558,Ann,Female,9-28-2001,71958,5.272,TRUE,Distribution
+559,Marilyn,Female,1-16-1996,118369,7.696,TRUE,Business Development
+560,Shawn,Male,3-13-2008,51667,6.339,FALSE,Product
+561,Ryan,Male,4-27-1999,85858,19.475,FALSE,Client Services
+562,Sean,Male,3-21-2009,131423,8.957,FALSE,Distribution
+563,Irene,,2-28-1991,135369,4.38,FALSE,Business Development
+564,,Female,8-23-2000,95866,19.388,,Sales
+565,Jeffrey,Male,9-20-1986,111376,2.673,TRUE,Business Development
+566,Theresa,Female,4-27-2001,75661,1.079,TRUE,Legal
+567,Harold,Male,6-23-2012,140444,3.771,FALSE,Distribution
+568,Bonnie,Female,12-23-2008,90427,2.01,TRUE,Client Services
+569,Alice,Female,3-23-1996,131952,12.09,FALSE,Engineering
+570,Maria,Female,3-14-2003,96250,10.056,FALSE,Business Development
+571,Aaron,,1-22-1986,63126,18.424,FALSE,Client Services
+572,Ralph,,7-28-1995,70635,2.147,FALSE,Client Services
+573,Andrew,Male,9-28-1990,137386,8.611,TRUE,Distribution
+574,William,Male,6-26-1997,104840,15.653,TRUE,Engineering
+575,Lori,Female,11-20-2015,75498,6.537,TRUE,Marketing
+576,Gerald,,4-15-1989,93712,17.426,TRUE,Distribution
+577,,Female,9-15-1985,133472,16.941,,Distribution
+578,,Male,7-30-2012,107351,5.329,,Marketing
+579,Ashley,Female,3-31-2006,142410,11.048,TRUE,Engineering
+580,Scott,Male,8-20-2011,37385,8.226,TRUE,Business Development
+581,Paula,Female,5-21-1983,58423,10.833,FALSE,Business Development
+582,,Female,9-14-2010,143638,9.662,,
+583,Teresa,Female,1-22-2013,113425,11.907,TRUE,Human Resources
+584,Randy,Male,2-25-2012,57266,14.077,FALSE,Product
+585,Joe,Male,1-19-1980,119667,1.148,TRUE,Finance
+586,Sarah,Female,8-17-2014,127118,11.176,FALSE,Legal
+587,Beverly,Female,10-17-1986,80838,8.115,FALSE,Engineering
+588,Gloria,Female,10-24-1987,39833,9.631,FALSE,Engineering
+589,Albert,Male,9-19-1992,45094,5.85,TRUE,Business Development
+590,Stephen,Male,10-29-1989,93997,18.093,TRUE,Business Development
+591,Antonio,,6-18-1989,103050,3.05,FALSE,Legal
+592,Jonathan,Male,8-21-2013,121797,16.923,FALSE,Product
+593,Ann,Female,9-23-1994,89443,17.94,TRUE,Sales
+594,Catherine,Female,9-25-1989,68164,18.393,FALSE,Client Services
+595,Louis,Male,8-16-2011,93022,9.146,TRUE,Human Resources
+596,Louise,Female,3-27-1995,43050,11.671,FALSE,Distribution
+597,Patrick,Male,12-30-2002,75423,5.368,TRUE,Business Development
+598,Victor,,7-28-2006,76381,11.159,TRUE,Sales
+599,Harry,Male,8-30-2011,67656,16.455,TRUE,Client Services
+600,Denise,Female,10-19-1992,137954,4.195,TRUE,Legal
+601,Sean,Male,1-17-1983,66146,11.178,FALSE,Human Resources
+602,Ernest,Male,7-20-2013,142935,13.198,TRUE,Product
+603,Kimberly,Female,1-26-2013,46233,8.862,TRUE,Engineering
+604,James,Male,1-15-1993,148985,19.28,FALSE,Legal
+605,John,Male,12-23-1982,146907,11.738,FALSE,Engineering
+606,Maria,Female,10-15-2011,43455,13.04,FALSE,Engineering
+607,Donna,Female,11-26-1982,82871,17.999,FALSE,Marketing
+608,Robin,Female,7-24-1987,100765,10.982,TRUE,Client Services
+609,Rose,Female,8-25-2002,134505,11.051,TRUE,Marketing
+610,Anthony,Male,10-16-2011,112769,11.625,TRUE,Finance
+611,Tina,Female,5-15-1997,56450,19.04,TRUE,Engineering
+612,George,Male,6-21-2013,98874,4.479,TRUE,Marketing
+613,Henry,,11-23-2014,132483,16.655,FALSE,Distribution
+614,Phillip,Male,1-31-1984,42392,19.675,FALSE,Finance
+615,Russell,Male,5-20-2013,96914,1.421,FALSE,Product
+616,Larry,Male,4-20-2013,60500,11.985,FALSE,Business Development
+617,Albert,Male,5-15-2012,129949,10.169,TRUE,Sales
